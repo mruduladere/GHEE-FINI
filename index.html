@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Ghee Fini</title>
+<meta name="claude:search" content="Portfolio website for Ghee Fini, a four-member creative design agency. Opens with inflatable bubble lettering and sand particles that react to the cursor, followed by work, services, team, about and contact sections in violet and lime.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Space+Grotesk:wght@400;500;700&family=Unbounded:wght@500;900&display=swap">
+<link rel="stylesheet" href="styles.css">
+
+<div id="intro" aria-label="Opening">
+  <canvas id="introGL" aria-hidden="true"></canvas>
+  <canvas id="sand" aria-hidden="true"></canvas>
+  <div class="intro-ui">
+    <span>MOVE TO DISTURB</span>
+    <button id="enter" type="button" class="pill">Enter the playground</button>
+  </div>
+</div>
+
+<header class="nav">
+  <a href="#top" class="brand">ghee fini</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a><a href="#services">Services</a><a href="#team">Team</a><a href="#about">About</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="floaters" id="floaters" aria-hidden="true"></div>
+    <h1><span class="l1">WE MAKE</span><span class="l2">THINGS</span><span class="l3">HAPPEN.</span></h1>
+    <p>We are Ghee Fini. Four minds, different perspectives, one creative playground. We turn ideas into visual experiences that refuse to be ordinary.</p>
+    <a class="scroll-ind" href="#work" aria-label="Scroll to our work"><i></i><span>scroll</span></a>
+  </section>
+
+  <section id="work" class="work">
+    <h2 class="exp"><span>The creative</span> <em>playground</em></h2>
+    <p class="note">Placeholder projects and generated art. Swap in your own work.</p>
+    <div id="gallery"></div>
+  </section>
+
+  <section id="services" class="services">
+    <h2 class="exp"><span>What</span> <em>we do</em></h2>
+    <div id="rows"></div>
+    <img id="follow" alt="" aria-hidden="true">
+  </section>
+
+  <section id="team" class="team">
+    <h2 class="exp">FOUR MINDS.<br><em>ZERO NORMAL.</em></h2>
+    <div class="stage" id="stage">
+      <svg id="links" aria-hidden="true"></svg>
+      <div class="core" aria-hidden="true"><img id="coreImg" alt=""></div>
+      <div class="readout" aria-live="polite">
+        <strong id="rName">One organism</strong>
+        <span id="rRole">Pick a planet</span>
+        <p id="rShort">Hover to meet someone. Click or tap to open their profile.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="tape" aria-hidden="true"><div data-speed="-1">design · technology · experimentation · design · technology · experimentation · </div></div>
+    <h2 class="words">NOT JUST AN AGENCY. A CREATIVE PLAYGROUND.</h2>
+    <p class="words story">We are four creative minds exploring design, technology, experimentation and unconventional ideas. We poke at things until they do something new. Then we make it useful.</p>
+    <div class="toys" id="toys" aria-hidden="true"></div>
+    <div class="tape lime" aria-hidden="true"><div data-speed="1">unconventional ideas · four minds · one playground · unconventional ideas · four minds · </div></div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>GOT AN IDEA?<br>LET'S MAKE IT REAL.</h2>
+    <p class="kicker">Let's make something weird.</p>
+    <button id="cta" type="button" class="cta magnet"><span>Copy our email</span></button>
+    <p class="mail"><a id="mail"></a></p>
+    <p id="status" role="status"></p>
+    <ul class="socials">
+      <li><a class="magnet" data-s="instagram" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a class="magnet" data-s="behance" target="_blank" rel="noopener">Behance</a></li>
+      <li><a class="magnet" data-s="linkedin" target="_blank" rel="noopener">LinkedIn</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <canvas id="footGL" role="img" aria-label="Ghee Fini"></canvas>
+    <a href="#top">Back to the top</a>
+  </footer>
+</main>
+
+<div id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheetTitle" hidden>
+  <button type="button" id="close" class="pill">Close</button>
+  <div id="sheetBody"></div>
+</div>
+<div id="cursor" aria-hidden="true"></div>
+
+<script src="content.js"></script>
+<script src="bubble.js"></script>
+<script src="site.js"></script>
+
+</body></html>
